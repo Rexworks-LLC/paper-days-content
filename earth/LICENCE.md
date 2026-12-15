@@ -1,6 +1,6 @@
 # Earth from above
 
-The pictures in this folder, as the collection's latest pack (earth-v1) holds them: 375 items, 375 files.
+The pictures in this folder, as the collection's latest pack (earth-v2) holds them: 375 items, 375 files.
 
 **Credits:** USGS EROS Center and NASA (public domain). Some pictures are cropped.
 
