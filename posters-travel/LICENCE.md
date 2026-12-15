@@ -1,6 +1,6 @@
 # Travel posters
 
-The pictures in this folder, as the collection's latest pack (posters-travel-v1) holds them: 367 items, 734 files.
+The pictures in this folder, as the collection's latest pack (posters-travel-v2) holds them: 367 items, 734 files.
 
 **Credits:** Albertina, Vienna · Basel Poster Collection · Bureau of Land Management · Indiana State Library · Library of Congress · Museum für Kunst und Gewerbe Hamburg · Musée Carnavalet, Paris · Queensland State Archives · Rijksmuseum · SBB Historic · Staatliche Museen zu Berlin · The New York Public Library · Wikimedia Commons
 
