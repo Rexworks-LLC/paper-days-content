@@ -1,6 +1,6 @@
 # Advertising posters
 
-The pictures in this folder, as the collection's latest pack (posters-advertising-v1) holds them: 367 items, 734 files.
+The pictures in this folder, as the collection's latest pack (posters-advertising-v2) holds them: 367 items, 734 files.
 
 **Credits:** Art Institute of Chicago · Boston Public Library · INHA, Paris · LACMA · Library of Congress · Museum für Kunst und Gewerbe Hamburg · Musée Carnavalet, Paris · Rijksmuseum · The Cleveland Museum of Art · The Metropolitan Museum of Art · The New York Public Library
 
