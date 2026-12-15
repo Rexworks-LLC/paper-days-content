@@ -1,6 +1,6 @@
 # Fruit
 
-The pictures in this folder, as the collection's latest pack (fruit-v1) holds them: 378 items, 378 files.
+The pictures in this folder, as the collection's latest pack (fruit-v1) holds them: 377 items, 377 files.
 
 **Credits:** National Agricultural Library, Agricultural Research Service, U.S. Department of Agriculture · public domain. Scans from Wikimedia Commons. Fruit names: Wikidata (CC0) and AGROVOC, FAO (CC BY 4.0).
 
